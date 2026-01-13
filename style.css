@@ -1,0 +1,126 @@
+body {
+    font-family: sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 40px 20px;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Carousel Styles - FORCED FIT */
+.carousel-wrapper {
+    position: relative;
+    margin-bottom: 40px;
+    width: 100%;
+    max-width: 1100px; /* Matches your container */
+    overflow: hidden;  /* Prevents anything from sticking out */
+}
+
+.carousel {
+    display: flex;
+    overflow-x: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 100%;
+}
+
+.carousel-item {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 100%; /* Forces the slide to be exactly the container width */
+    scroll-snap-align: start;
+}
+
+.carousel-item img {
+    /* These !important tags force the image to stay inside the box */
+    width: 100% !important; 
+    height: 400px !important; 
+    object-fit: cover !important; 
+    display: block;
+}
+
+.carousel-nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.carousel-nav a {
+    width: 12px;
+    height: 12px;
+    background-color: #bbb;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+/* Wiki Content Styles */
+.wiki-content {
+    background: #fff;
+    padding: 40px;
+    margin-bottom: 50px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    border-left: 6px solid #333;
+}
+
+.wiki-header {
+    font-size: 2rem;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Card Section Styles */
+.campaign-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.image-container {
+    width: 100%;
+    height: 220px;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.text-box {
+    padding: 25px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+body {
+    background-color: rgb(248, 240, 244) !important;
+}
